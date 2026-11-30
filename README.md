@@ -142,6 +142,14 @@ Screenshots of the runs are in [`docs/screenshots`](docs/screenshots). Verified 
 
 ![Athena queries](docs/screenshots/03_athena_queries.png)
 
+**Snowflake star schema** (row counts, zero orphan rows, daily city AQI mart)
+
+![Snowflake table counts](docs/screenshots/08_snowflake_counts.png)
+
+![Snowflake orphan check](docs/screenshots/09_snowflake_orphans.png)
+
+![Snowflake AQI mart](docs/screenshots/10_snowflake_aqi_mart.png)
+
 **Databricks run on the Nagpur sample**
 
 ![Databricks clean rows by month](docs/screenshots/04_databricks_clean_by_month.png)
